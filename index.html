@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="lv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Emila Eglītes programmēšanas portfolio." />
+    <title>Emils Eglīte — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="site-header">
+      <a class="logo" href="#sakums" aria-label="Uz sākumu">EE<span>.</span></a>
+      <nav aria-label="Galvenā navigācija">
+        <a href="#par-mani">Par mani</a>
+        <a href="#projekti">Projekti</a>
+        <a href="#kontakti">Kontakti</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sakums" class="hero section">
+        <p class="eyebrow">PORTFOLIO / 2026</p>
+        <div class="hero-grid">
+          <div>
+            <h1>Emils<br /><em>Eglīte</em></h1>
+            <p class="hero-copy">Programmēšanas 3. kursa audzēknis, kuram patīk veidot spēles, tīmekļa vietnes un idejas, ko var parādīt uz ekrāna.</p>
+            <a class="button" href="#projekti">Apskatīt projektus <span>↓</span></a>
+          </div>
+          <aside class="status-card" aria-label="Īss profils">
+            <span class="status-dot"></span>
+            <p>Pašlaik mācos</p>
+            <strong>VTDt tehnikumā, Cēsīs</strong>
+            <hr />
+            <p>Specialitāte</p>
+            <strong>Programmētājs · 3. kurss</strong>
+          </aside>
+        </div>
+      </section>
+
+      <section id="par-mani" class="about section">
+        <p class="eyebrow">01 / PAR MANI</p>
+        <div class="about-grid">
+          <h2>Man patīk pārvērst ideju par kaut ko, ko var <em>izmantot.</em></h2>
+          <div>
+            <p>Es mācos par programmētāju VTDt tehnikumā Cēsīs. Mani visvairāk interesē spēļu veidošana, programmēšana, video rediģēšana un satura veidošana.</p>
+            <p>Man ir svarīgi, lai projekts ne tikai strādā, bet arī ir saprotams un vizuāli interesants lietotājam.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section">
+        <p class="eyebrow">02 / PRASMES</p>
+        <div class="skills-list">
+          <div><span>01</span><strong>Lua</strong><p>Roblox Studio spēļu loģika</p></div>
+          <div><span>02</span><strong>Roblox Studio</strong><p>Spēļu pasaules un sistēmas</p></div>
+          <div><span>03</span><strong>HTML &amp; CSS</strong><p>Responsīvas tīmekļa vietnes</p></div>
+          <div><span>04</span><strong>JavaScript</strong><p>Interaktivitāte tīmeklī</p></div>
+          <div><span>05</span><strong>Video rediģēšana</strong><p>Digitāls saturs un montāža</p></div>
+        </div>
+      </section>
+
+      <section id="projekti" class="projects section">
+        <p class="eyebrow">03 / PROJEKTI</p>
+        <h2>Darbi, kuros esmu ielicis savu laiku un idejas.</h2>
+        <div class="project-grid">
+          <article class="project-card weather-card">
+            <div class="project-visual weather-visual" aria-hidden="true">
+              <span class="sun"></span><span class="cloud one"></span><span class="cloud two"></span>
+              <div class="temperature">18°<small>Cēsis</small></div>
+              <div class="forecast"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-content">
+              <p class="project-number">PROJEKTS 01</p>
+              <h3>Weather Forecast</h3>
+              <p>Laikapstākļu prognozes mājaslapa, kurā lietotājs var apskatīt aktuālo laiku un prognozi izvēlētai vietai.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
+                <a href="#" title="Pievieno savu GitHub repozitorija saiti">GitHub kods ↗</a>
+                <a href="#" title="Pievieno izvērstā projekta vai video saiti">Demonstrācija ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card burger-card">
+            <div class="project-visual burger-visual" aria-hidden="true">
+              <div class="burger-scene"><span class="top-bun"></span><span class="lettuce"></span><span class="cheese"></span><span class="patty"></span><span class="bottom-bun"></span></div>
+              <span class="roblox-label">ROBLOX STUDIO</span>
+            </div>
+            <div class="project-content">
+              <p class="project-number">PROJEKTS 02</p>
+              <h3>Burgeru spēle</h3>
+              <p>Roblox Studio spēle ar burgeru gatavošanas sistēmu: spēlētājs paņem sastāvdaļas pareizā secībā un saliek burgeri klienta pasūtījumam.</p>
+              <div class="tags"><span>Lua</span><span>Roblox Studio</span><span>Game design</span></div>
+              <div class="project-links">
+                <a href="#" title="Pievieno savu GitHub repozitorija saiti">GitHub kods ↗</a>
+                <a href="#" title="Pievieno Roblox spēles vai video saiti">Demonstrācija ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="hint">Piezīme: pirms iesniegšanas nomaini abas “GitHub kods” un “Demonstrācija” saites pret īstajām saitēm.</p>
+      </section>
+    </main>
+
+    <footer id="kontakti" class="contact section">
+      <p class="eyebrow">04 / KONTAKTI</p>
+      <h2>Ir ideja vai jautājums?<br /><a href="mailto:emils1277@gmail.com">Uzraksti man.</a></h2>
+      <a class="email" href="mailto:emils1277@gmail.com">emils1277@gmail.com ↗</a>
+      <p class="copyright">© <span id="year"></span> Emils Eglīte</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
