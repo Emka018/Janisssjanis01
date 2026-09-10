@@ -353,6 +353,39 @@ h2 em {
   font-size: 11px;
 }
 
+/* CSN TEST */
+.traffic-visual {
+  background: #e8ecea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 18px;
+}
+
+.traffic-sign {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  background: white;
+  border: 12px solid #e53935;
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--ink);
+  box-shadow: 0 10px 0 rgba(20, 33, 42, 0.12);
+}
+
+.traffic-label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+  text-align: center;
+}
+
 .project-content {
   padding: 28px;
 }

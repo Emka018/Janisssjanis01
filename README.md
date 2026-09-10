@@ -1,2 +1,1 @@
-# Janisssjanis01
-kanāls
+izpildi 
